@@ -42,7 +42,7 @@ Beginners who want a simple, guided mobile app to learn exercises, log workouts,
 - Typography: `DM Sans`
 
 ## Tools We Use
-- FlutterFlow Studio, Firebase (Auth + Firestore), Gemini API (`gemini-4-hydrogen`), Antigravity, Figma, GitHub (`buildeer-cooke`)
+- FlutterFlow Studio, Firebase (Auth + Firestore), Gemini API (`gemini-4-hydrogen`), Antigravity, Codex (in FlutterFlow AI Agent), Figma, GitHub (`buildeer-cooke`)
 
 ## Roles
 - **Design & AI Lead:** DATU JOHARI I. ESMAIL
