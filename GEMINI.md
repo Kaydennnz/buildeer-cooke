@@ -3,8 +3,8 @@
 ## App Name & Project Number
 - **App Name:** Buildeer
 - **Project #:** 17 — Workout Builder (`STARTER`)
-- **Team Name:** *(fill in)*
-- **Members:** *(fill in all 3 names)*
+- **Team Name:** Team Cooked
+- **Members:** DATU JOHARI I. ESMAIL, Al-kaizer Jailadi
 
 ## The Problem
 Many beginners want to start exercising but feel overwhelmed by complex routines and don't know which exercises to do, how to track their sets and reps, or how to build a realistic weekly schedule.
@@ -35,16 +35,15 @@ Beginners who want a simple, guided mobile app to learn exercises, log workouts,
 - **`exercises`**: `name` (String), `muscle_group` (String), `difficulty` (String), `equipment` (String), `instructions` (String), `default_sets` (Integer), `default_reps` (Integer)
 - **`workout_logs`**: `user_ref` (Document Reference -> users), `exercise_name` (String), `sets` (Integer), `reps` (Integer), `logged_date` (DateTime), `notes` (String)
 
-## Design System (Crisp Light Athletic)
-- Background: `#F7F8FA` | Surface/Card: `#FFFFFF` (1px `#E4E7EC` border)
-- Primary Text: `#111827` | Secondary Text: `#6B7280`
-- Primary Accent: `#FF5A36` | Error: `#DC2626` | Success: `#16A34A`
-- Typography: `Plus Jakarta Sans` / `Inter`
+## Design System (Dark + Orange — Figma Workout UI Kit)
+- Background Gradient: `#353A40` → `#121416` | Surface/Card: `#222529` (1px `#505962` border) | Input Fill: `#3F3F46`
+- Primary Text: `#FFFFFF` | Secondary Text: `#A1A1AA` | Hint Text: `#C6C6C6`
+- Primary Accent: `#F06500` | Secondary Accent: `#FFA05C` | Error: `#DC2626` | Success: `#16A34A`
+- Typography: `DM Sans`
 
 ## Tools We Use
-- FlutterFlow Studio, Firebase (Auth + Firestore), Gemini API, Antigravity, GitHub (`buildeer-cooke`)
+- FlutterFlow Studio, Firebase (Auth + Firestore), Gemini API (`gemini-4-hydrogen`), Antigravity, Figma, GitHub (`buildeer-cooke`)
 
 ## Roles
-- **Design Lead:** *(name)*
-- **Data Lead:** *(name)*
-- **AI Lead:** *(name)*
+- **Design & AI Lead:** DATU JOHARI I. ESMAIL
+- **Data Lead:** Al-kaizer Jailadi
